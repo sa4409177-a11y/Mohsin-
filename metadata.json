@@ -1,0 +1,6 @@
+{
+  "name": "Islamic Hidayat",
+  "description": "Personal Islamic research app for studying the Holy Quran with Mufti Taqi Usmani's Urdu translation, organizing 700+ Quranic topics in book format, Tafseer, Hadith, search, and offline backup.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

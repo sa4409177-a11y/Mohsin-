@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Islamic Hidayat</string>
+    <string name="app_name_urdu">اسلامی ہدایت</string>
+    <string name="app_subtitle_urdu">قرآن، موضوعات، تفاسیر اور ذاتی اسلامی تحقیق</string>
+    <string name="nav_home">ہوم</string>
+    <string name="nav_quran">قرآن مجید</string>
+    <string name="nav_topics">موضوعاتِ قرآن</string>
+    <string name="nav_tafseer">تفاسیر</string>
+    <string name="nav_hadith">حدیث</string>
+    <string name="nav_bookmarks">بک مارک</string>
+    <string name="nav_search">تلاش</string>
+    <string name="nav_library">میری لائبریری</string>
+    <string name="nav_settings">سیٹنگز</string>
+    <string name="nav_admin">انتظامی پینل</string>
+    <string name="error_network_sync">انٹرنیٹ دستیاب نہیں یا سرور سے رابطہ نہ ہو سکا</string>
+</resources>
